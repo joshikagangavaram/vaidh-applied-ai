@@ -1,0 +1,41 @@
+﻿# Python environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Supplied assignment datasets - never upload
+student_pack/
+Applied_AI_Student_Pack*.zip
+assignment_extracted.txt
+
+# Local application data and databases
+vaidh/data/*
+!vaidh/data/.gitkeep
+vaidh/database/*
+vaidh/logs/*
+!vaidh/logs/.gitkeep
+
+# Generated artifacts - selectively include later
+vaidh/artifacts/*
+!vaidh/artifacts/.gitkeep
+
+# Models and local runtime files
+vaidh/models/**/*.pt
+vaidh/models/**/*.pth
+vaidh/models/**/*.bin
+vaidh/models/**/*.safetensors
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Browser profile - private data
+edge-pdf-profile/
