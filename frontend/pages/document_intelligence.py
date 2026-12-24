@@ -8,6 +8,7 @@ import pymupdf
 import streamlit as st
 
 from config.settings import Settings
+from config.paths import student_pack_root
 from core.document_processing.catalog import SampleCatalog, SourceSample
 from core.document_processing.corpus import prepare_corpus_passages
 from core.document_processing.ocr import TesseractOcr
@@ -73,8 +74,7 @@ def render(settings: Settings) -> None:
         st.error(f"Local document storage is unavailable ({type(exc).__name__}). No file was processed.")
         return
     service = _service(settings, store)
-    workspace = Path(__file__).resolve().parents[2]
-    catalog = SampleCatalog(workspace.parent / "student_pack" / "Applied_AI_Student_Pack")
+    catalog = SampleCatalog(student_pack_root())
 
     left, right = st.columns([1, 1])
     with left:

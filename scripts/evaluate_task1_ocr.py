@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from core.document_processing.catalog import SampleCatalog
 from core.document_processing.ocr import TesseractOcr
 from core.document_processing.processor import extract_pdf
+from config.paths import student_pack_root
 
 
 def normalized(text: str) -> str:
@@ -29,7 +30,7 @@ def edit_distance(left: str, right: str) -> int:
 
 
 def main() -> int:
-    pack_root = Path(__file__).resolve().parents[2] / "student_pack" / "Applied_AI_Student_Pack"
+    pack_root = student_pack_root()
     catalog = SampleCatalog(pack_root)
     references = {item["document_id"]: item for item in (json.loads(line) for line in (pack_root / "data/references/ocr_ground_truth.jsonl").read_text(encoding="utf-8").splitlines() if line.strip())}
     engine = TesseractOcr()

@@ -1,4 +1,4 @@
-﻿# Python environments and caches
+# Python environments and caches
 **/.venv/
 **/venv/
 **/__pycache__/
@@ -15,21 +15,23 @@ Applied_AI_Student_Pack*.zip
 assignment_extracted.txt
 
 # Local application data and databases
-vaidh/data/*
-!vaidh/data/.gitkeep
-vaidh/database/*
-vaidh/logs/*
-!vaidh/logs/.gitkeep
+/data/*
+!/data/.gitkeep
+/database/*
+/logs/*
+!/logs/.gitkeep
 
 # Generated artifacts - selectively include later
-vaidh/artifacts/*
-!vaidh/artifacts/.gitkeep
+/artifacts/*
+!/artifacts/.gitkeep
 
 # Models and local runtime files
-vaidh/models/**/*.pt
-vaidh/models/**/*.pth
-vaidh/models/**/*.bin
-vaidh/models/**/*.safetensors
+/models/**/*.pt
+/models/**/*.pth
+/models/**/*.bin
+/models/**/*.safetensors
+*.sqlite3
+*.db
 
 # Editor and OS files
 .vscode/

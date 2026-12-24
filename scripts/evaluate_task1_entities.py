@@ -8,10 +8,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from core.document_processing.entities import extract_entities
+from config.paths import student_pack_root
 
 
 def main() -> None:
-    root = Path(__file__).resolve().parents[2] / "student_pack" / "Applied_AI_Student_Pack"
+    root = student_pack_root()
     reference_file = root / "data" / "references" / "ocr_ground_truth.jsonl"
     records = [json.loads(line) for line in reference_file.read_text(encoding="utf-8").splitlines() if line.strip()]
     # Manually checked exact amount spans from the two supplied reference texts.

@@ -8,6 +8,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from config.settings import Settings
+from config.paths import student_pack_root
 from core.document_processing.catalog import SampleCatalog
 from core.document_processing.service import DocumentService
 from core.document_processing.store import DocumentStore
@@ -15,7 +16,7 @@ from core.document_processing.store import DocumentStore
 
 def main() -> None:
     project_root = Path(__file__).resolve().parents[1]
-    pack_root = project_root.parent / "student_pack" / "Applied_AI_Student_Pack"
+    pack_root = student_pack_root()
     catalog = SampleCatalog(pack_root)
     if not catalog.samples:
         raise SystemExit("Configured source samples are unavailable.")

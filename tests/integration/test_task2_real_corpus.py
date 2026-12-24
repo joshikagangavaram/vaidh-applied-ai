@@ -5,16 +5,18 @@ from pathlib import Path
 from core.knowledge_graph.legal_graph import LegalGraph
 from core.retrieval.legal_search import LegalSearch
 from core.retrieval.task2_inputs import petition_question
+from config.paths import student_pack_root
+from config.settings import Settings
 
 
 ROOT = Path(__file__).resolve().parents[2]
-PACK = ROOT.parent / "student_pack" / "Applied_AI_Student_Pack"
+PACK = student_pack_root()
 
 
 class Task2RealCorpusTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.search = LegalSearch.from_files(PACK / "data/clean_corpus/documents.jsonl", ROOT / "data/legal_passages.jsonl")
+        cls.search = LegalSearch.from_files(PACK / "data/clean_corpus/documents.jsonl", Settings.from_env().data_dir / "legal_passages.jsonl")
 
     def test_full_corpus_coverage_offsets_and_source_ids(self):
         self.assertEqual(self.search.coverage()["records"], 244)

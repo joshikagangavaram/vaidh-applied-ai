@@ -9,15 +9,16 @@ import streamlit as st
 from core.knowledge_graph.legal_graph import LegalGraph
 from core.retrieval.legal_search import LegalSearch
 from core.retrieval.task2_inputs import petition_question
+from config.paths import student_pack_root
+from config.settings import Settings
 from frontend.components.layout import page_header
 
-ROOT = Path(__file__).resolve().parents[2]
-PACK = ROOT.parent / "student_pack" / "Applied_AI_Student_Pack"
+PACK = student_pack_root()
 
 
 @st.cache_resource(show_spinner="Indexing the supplied legal corpus locally...")
 def _search() -> LegalSearch:
-    return LegalSearch.from_files(PACK / "data/clean_corpus/documents.jsonl", ROOT / "data/legal_passages.jsonl")
+    return LegalSearch.from_files(PACK / "data/clean_corpus/documents.jsonl", Settings.from_env().data_dir / "legal_passages.jsonl")
 
 
 def _answer(items: list, graph_items: list = ()) -> str:
@@ -157,7 +158,7 @@ def render() -> None:
 
 
 def _show_metrics() -> None:
-    result = ROOT / "artifacts/task2_search_evaluation.json"
+    result = Settings.from_env().artifacts_dir / "task2_search_evaluation.json"
     if not result.is_file():
         st.caption("Run `python scripts/evaluate_task2_search.py` to create the reproducible ten-query score table.")
         return

@@ -1,6 +1,7 @@
 import sys
 import unittest
 from pathlib import Path
+from config.paths import student_pack_root
 
 from core.document_processing.catalog import SampleCatalog
 from core.document_processing.ocr import TesseractOcr
@@ -9,8 +10,7 @@ from core.document_processing.processor import extract_pdf
 
 class LiveOcrTests(unittest.TestCase):
     def test_scan_sample_with_real_tesseract_when_configured(self):
-        project_root = Path(__file__).resolve().parents[2]
-        pack_root = project_root.parent / "student_pack" / "Applied_AI_Student_Pack"
+        pack_root = student_pack_root()
         catalog = SampleCatalog(pack_root)
         samples = [item for item in catalog.samples if item.document_id == "controlled-ocr-en"]
         if not samples:

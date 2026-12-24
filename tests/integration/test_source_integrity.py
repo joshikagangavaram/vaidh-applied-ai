@@ -2,11 +2,12 @@ import hashlib
 import json
 import unittest
 from pathlib import Path
+from config.paths import student_pack_root
 
 
 class SourceIntegrityTests(unittest.TestCase):
     def test_pack_manifest_hashes_remain_unchanged(self):
-        pack = Path(__file__).resolve().parents[3] / "student_pack" / "Applied_AI_Student_Pack"
+        pack = student_pack_root()
         manifest_path = pack / "file_manifest.json"
         if not manifest_path.is_file():
             self.skipTest("Supplied source pack is not present in this workspace.")

@@ -17,7 +17,8 @@ class Settings:
     def from_env(cls) -> "Settings":
         base=Path(__file__).resolve().parents[1]; level=os.getenv("VAIDH_LOG_LEVEL","INFO").upper()
         if level not in {"DEBUG","INFO","WARNING","ERROR","CRITICAL"}: raise ValueError("VAIDH_LOG_LEVEL must be a standard logging level")
-        return cls(environment=os.getenv("VAIDH_ENV","local").strip() or "local",log_level=level,data_dir=_path_env("VAIDH_DATA_DIR",base/"data"),database_path=_path_env("VAIDH_DATABASE_PATH",base/"data"/"vaidh.sqlite3"),artifacts_dir=_path_env("VAIDH_ARTIFACTS_DIR",base/"artifacts"),logs_dir=_path_env("VAIDH_LOGS_DIR",base/"logs"),max_upload_bytes=_positive_int_env("VAIDH_MAX_UPLOAD_BYTES",30*1024*1024))
+        runtime = base.parent / "vaidh-local-runtime"
+        return cls(environment=os.getenv("VAIDH_ENV","local").strip() or "local",log_level=level,data_dir=_path_env("VAIDH_DATA_DIR",runtime/"data"),database_path=_path_env("VAIDH_DATABASE_PATH",runtime/"data"/"vaidh.sqlite3"),artifacts_dir=_path_env("VAIDH_ARTIFACTS_DIR",runtime/"artifacts"),logs_dir=_path_env("VAIDH_LOGS_DIR",runtime/"logs"),max_upload_bytes=_positive_int_env("VAIDH_MAX_UPLOAD_BYTES",30*1024*1024))
 def _path_env(name: str, default: Path) -> Path:
     value=os.getenv(name); return Path(value).expanduser().resolve() if value else default.resolve()
 
