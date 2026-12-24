@@ -3,7 +3,10 @@ from __future__ import annotations
 
 import json
 import sys
+import time
+import tracemalloc
 from pathlib import Path
+
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -53,6 +56,8 @@ def serialize(item: dict) -> dict:
 
 
 def main() -> int:
+    tracemalloc.start()
+    benchmark_start = time.perf_counter()
     settings = Settings.from_env()
     search = LegalSearch.from_files(PACK / "data/clean_corpus/documents.jsonl", settings.data_dir / "legal_passages.jsonl")
     queries = read_jsonl(PACK / "data/evaluation/retrieval_queries.jsonl")
@@ -83,7 +88,37 @@ def main() -> int:
         on = [{"document_id": p.document_id} for p in gr["passages"]] + [{"document_id": x["passage"].document_id} for x in base]
         graph_cases.append({"query_id": q["query_id"], "question": question, "filters": filters, "graph_status": gr["status"], "path": gr["path"], "graph_evidence": [serialize({"passage": p}) for p in gr["passages"]], "graph_off_mrr_at_5": reciprocal_rank(base, refs[q["query_id"]]), "graph_on_mrr_at_5": reciprocal_rank(on, refs[q["query_id"]]), "graph_off_top5": [serialize(x) for x in unique_documents(base)], "graph_on_document_ids": [x["document_id"] if "document_id" in x else x["passage"].document_id for x in unique_documents(on)]})
     errors = [{"query_id": c["query_id"], "method": m, "mrr_at_5": c["methods"][m]["mrr_at_5"], "expected_document_ids": c["relevant_document_ids"], "top_5_document_ids": [x["document_id"] for x in c["methods"][m]["top_5"]]} for c in cases for m in ("sparse", "dense", "hybrid") if c["methods"][m]["mrr_at_5"] < 1.0]
-    output = {"metric": "MRR@5", "matching": "first occurrence of each distinct document_id in returned passage order; known positive document IDs from supplied references", "coverage": search.coverage(), "dense_method": "deterministic 2048-dimensional hashed token and character 3/4-gram cosine vectors; no pretrained model", "aggregate_mrr_at_5": aggregate, "cases": cases, "error_examples": errors, "graph": {"record_ids": sorted(graph.nodes), "node_count": len(graph.nodes), "edge_count": len(graph.edges), "comparison": graph_cases, "graph_off_mean_mrr_at_5": sum(x["graph_off_mrr_at_5"] for x in graph_cases)/len(graph_cases), "graph_on_mean_mrr_at_5": sum(x["graph_on_mrr_at_5"] for x in graph_cases)/len(graph_cases), "unfiltered_path_demo": {"status": graph_demo["status"], "path": graph_demo["path"], "relation": graph_demo["relation"], "evidence": [serialize({"passage": p}) for p in graph_demo["passages"]]}}}
+    elapsed_seconds = time.perf_counter() - benchmark_start
+    _, peak_memory_bytes = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
+    output = {
+        "metric": "MRR@5",
+        "matching": "first occurrence of each distinct document_id in returned passage order; known positive document IDs from supplied references",
+        "coverage": search.coverage(),
+        "dense_method": "deterministic 2048-dimensional hashed token and character 3/4-gram cosine vectors; no pretrained model",
+        "aggregate_mrr_at_5": aggregate,
+        "benchmark": {
+            "total_elapsed_seconds": round(elapsed_seconds, 3),
+            "peak_python_memory_mb": round(peak_memory_bytes / (1024 * 1024), 2),
+            "memory_measurement": "tracemalloc peak Python allocations; not total process RAM"
+        },
+        "cases": cases,
+        "error_examples": errors,
+        "graph": {
+            "record_ids": sorted(graph.nodes),
+            "node_count": len(graph.nodes),
+            "edge_count": len(graph.edges),
+            "comparison": graph_cases,
+            "graph_off_mean_mrr_at_5": sum(x["graph_off_mrr_at_5"] for x in graph_cases) / len(graph_cases),
+            "graph_on_mean_mrr_at_5": sum(x["graph_on_mrr_at_5"] for x in graph_cases) / len(graph_cases),
+            "unfiltered_path_demo": {
+                "status": graph_demo["status"],
+                "path": graph_demo["path"],
+                "relation": graph_demo["relation"],
+                "evidence": [serialize({"passage": p}) for p in graph_demo["passages"]]
+            }
+        }
+    }
     target = settings.artifacts_dir / "task2_search_evaluation.json"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
