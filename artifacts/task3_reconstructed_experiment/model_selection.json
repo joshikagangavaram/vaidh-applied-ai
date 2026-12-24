@@ -1,0 +1,108 @@
+{
+  "experiment": "task3_reconstructed_annotation_model_selection",
+  "metric": "mean per-question MRR@5",
+  "selected_configuration": "full_features",
+  "selection_rule": "Highest validation MRR@5; full_features wins exact ties.",
+  "training_pairs": 324,
+  "validation_labelled_candidates": 15,
+  "validation_unlabelled_candidates": 10,
+  "validation_ranking_includes_unlabelled_candidates": true,
+  "configurations": {
+    "full_features": {
+      "feature_names": [
+        "query_coverage",
+        "passage_precision",
+        "bigram_coverage",
+        "exact_phrase",
+        "query_length",
+        "passage_length"
+      ],
+      "validation_mrr_at_5": 1.0,
+      "per_question": {
+        "VQ01": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.7436967054286377,
+              "label": 1
+            }
+          ]
+        },
+        "VQ02": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-f3c4a6ccf1f29c386523ad11cb1c499c0ecb7568ffeda3aeee4bc4b53f6e477d",
+              "score": 0.909440107093736,
+              "label": 1
+            }
+          ]
+        },
+        "VQ03": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-12c2883efa0b77c4",
+              "passage_id": "passage-b41f8684531c251e779ef566d40c83a19d32da03bd139fb65900851078bba019",
+              "score": 0.6425227429869703,
+              "label": 1
+            }
+          ]
+        }
+      },
+      "checkpoint": "task3_reranker_full_features.npz",
+      "checkpoint_sha256": "4b0fc43ea527defcdeea3cd799ba1e03813e4e1249f9f97994ac9f5abd613742"
+    },
+    "without_bigram_overlap": {
+      "feature_names": [
+        "query_coverage",
+        "passage_precision",
+        "exact_phrase",
+        "query_length",
+        "passage_length"
+      ],
+      "validation_mrr_at_5": 1.0,
+      "per_question": {
+        "VQ01": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.7422213015251832,
+              "label": 1
+            }
+          ]
+        },
+        "VQ02": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.9273778691060458,
+              "label": 1
+            }
+          ]
+        },
+        "VQ03": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-12c2883efa0b77c4",
+              "passage_id": "passage-b41f8684531c251e779ef566d40c83a19d32da03bd139fb65900851078bba019",
+              "score": 0.6123379176491311,
+              "label": 1
+            }
+          ]
+        }
+      },
+      "checkpoint": "task3_reranker_without_bigram_overlap.npz",
+      "checkpoint_sha256": "cc684e48dbcbaa4c3f062ada62d4ee6d9d214a61ce6ed2cece353ac2d3d48be1"
+    }
+  },
+  "warning": "Reconstructed annotations; only three validation questions. Validation MRR is a small-sample selection signal."
+}

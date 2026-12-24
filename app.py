@@ -4,7 +4,7 @@ from config.logging_config import configure_logging
 from config.settings import Settings
 from frontend.components.layout import render_shell
 from frontend.navigation import PAGES
-from frontend.pages import dashboard, document_intelligence, legal_research, system, workspaces
+from frontend.pages import dashboard, document_intelligence, legal_research, system, workspaces, evidence_analysis, meeting_intelligence
 
 def main() -> None:
     settings = Settings.from_env()
@@ -21,6 +21,10 @@ def main() -> None:
     elif selected == "System & Performance":
         system.render(settings)
         logger.info("system_status_viewed")
+    elif selected == "Evidence Analysis":
+        evidence_analysis.render(settings)
+    elif selected == "Meeting Intelligence":
+        meeting_intelligence.render(settings)
     else:
         workspaces.render(selected)
 

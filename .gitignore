@@ -41,3 +41,7 @@ Thumbs.db
 
 # Browser profile - private data
 edge-pdf-profile/
+!/artifacts/task3_reconstructed_experiment/
+!/artifacts/task3_reconstructed_experiment/**
+!/artifacts/task4_meeting_intelligence/
+!/artifacts/task4_meeting_intelligence/**

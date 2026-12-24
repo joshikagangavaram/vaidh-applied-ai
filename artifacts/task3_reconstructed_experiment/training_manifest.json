@@ -1,0 +1,154 @@
+{
+  "experiment": "task3_reconstructed_annotation_training",
+  "annotation_provenance": "These are reconstructed/reviewed annotations, not the original 68 training labels. Validation provenance is mixed.",
+  "annotation_source_sha256": "55b206b27c5b4ef3307e7f5eb3fde30e2c4519b1da202f58dcf4e89e4b304595",
+  "annotation_backup_sha256": "55b206b27c5b4ef3307e7f5eb3fde30e2c4519b1da202f58dcf4e89e4b304595",
+  "reconstructed_draft_sha256": "8d9745db8880f8481d2d92aaabdb988acbf814c46ccf0643d71c7c425c102707",
+  "training_pairs": 324,
+  "training_positive": 137,
+  "training_negative": 187,
+  "training_questions": [
+    "TQ01",
+    "TQ02",
+    "TQ03",
+    "TQ04",
+    "TQ05",
+    "TQ06",
+    "TQ07",
+    "TQ08",
+    "TQ09",
+    "TQ10"
+  ],
+  "training_families": [
+    "family-33e1f2303dc90777",
+    "family-4e655fc38bcb1296",
+    "family-8af613e8043afb21",
+    "family-944b723c7f066c92",
+    "family-c571e9f6cbbf53eb"
+  ],
+  "validation_questions": [
+    "VQ01",
+    "VQ02",
+    "VQ03"
+  ],
+  "validation_families": [
+    "family-61f4da31d9d2d326",
+    "family-d978821fc08970e4"
+  ],
+  "validation_labelled_candidates": 15,
+  "validation_unlabelled_candidates": 10,
+  "validation_used_for_weight_fitting": false,
+  "public_evaluation_used_for_weight_fitting": false,
+  "selected_configuration": "full_features",
+  "model_parameters": {
+    "algorithm": "NumPy logistic regression",
+    "learning_rate": 0.05,
+    "epochs": 1200,
+    "l2": 0.01
+  },
+  "artifacts": {
+    "full_features": {
+      "feature_names": [
+        "query_coverage",
+        "passage_precision",
+        "bigram_coverage",
+        "exact_phrase",
+        "query_length",
+        "passage_length"
+      ],
+      "validation_mrr_at_5": 1.0,
+      "per_question": {
+        "VQ01": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.7436967054286377,
+              "label": 1
+            }
+          ]
+        },
+        "VQ02": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-f3c4a6ccf1f29c386523ad11cb1c499c0ecb7568ffeda3aeee4bc4b53f6e477d",
+              "score": 0.909440107093736,
+              "label": 1
+            }
+          ]
+        },
+        "VQ03": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-12c2883efa0b77c4",
+              "passage_id": "passage-b41f8684531c251e779ef566d40c83a19d32da03bd139fb65900851078bba019",
+              "score": 0.6425227429869703,
+              "label": 1
+            }
+          ]
+        }
+      },
+      "checkpoint": "task3_reranker_full_features.npz",
+      "checkpoint_sha256": "4b0fc43ea527defcdeea3cd799ba1e03813e4e1249f9f97994ac9f5abd613742"
+    },
+    "without_bigram_overlap": {
+      "feature_names": [
+        "query_coverage",
+        "passage_precision",
+        "exact_phrase",
+        "query_length",
+        "passage_length"
+      ],
+      "validation_mrr_at_5": 1.0,
+      "per_question": {
+        "VQ01": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.7422213015251832,
+              "label": 1
+            }
+          ]
+        },
+        "VQ02": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-073574ab2cfb2aae",
+              "passage_id": "passage-cd6e325855605c8bf20c979d1a6305e8541bb1dfdfd1c65fb75752d4ebc07601",
+              "score": 0.9273778691060458,
+              "label": 1
+            }
+          ]
+        },
+        "VQ03": {
+          "mrr_at_5": 1.0,
+          "top_5": [
+            {
+              "document_id": "sc-12c2883efa0b77c4",
+              "passage_id": "passage-b41f8684531c251e779ef566d40c83a19d32da03bd139fb65900851078bba019",
+              "score": 0.6123379176491311,
+              "label": 1
+            }
+          ]
+        }
+      },
+      "checkpoint": "task3_reranker_without_bigram_overlap.npz",
+      "checkpoint_sha256": "cc684e48dbcbaa4c3f062ada62d4ee6d9d214a61ce6ed2cece353ac2d3d48be1"
+    }
+  },
+  "public_evaluation_completed": false,
+  "limitations": [
+    "Annotations are reconstructed, not the original 83 labels.",
+    "Validation provenance is mixed.",
+    "Validation contains only three questions.",
+    "Ten unlabelled validation candidates are ranked but not treated as negatives.",
+    "Lexical features do not establish semantic legal relevance."
+  ]
+}
