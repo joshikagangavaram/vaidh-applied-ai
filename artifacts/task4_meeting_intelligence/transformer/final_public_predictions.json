@@ -1,0 +1,3035 @@
+[
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M01",
+    "span_id": "S002",
+    "text": "Our purpose is to organise the file, not decide which side is telling the truth.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M01",
+    "span_id": "S003",
+    "text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M01",
+    "span_id": "S004",
+    "text": "Neither document includes a court finding resolving that difference.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M02",
+    "span_id": "S005",
+    "text": "The invoice total is INR 480,000.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M02",
+    "span_id": "S006",
+    "text": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M02",
+    "span_id": "S007",
+    "text": "Please keep the petition's account separate from the respondent's account.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M02",
+    "span_id": "S008",
+    "text": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M03",
+    "span_id": "S009",
+    "text": "The original reply puts the payment on 28 March 2026.",
+    "actual_role": "FACT",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M03",
+    "span_id": "S010",
+    "text": "The corrected reply puts it on 30 March 2026.",
+    "actual_role": "FACT",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M03",
+    "span_id": "S011",
+    "text": "Those are different copies of one response, not two independent confirmations.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M03",
+    "span_id": "S012",
+    "text": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M04",
+    "span_id": "S013",
+    "text": "Agreed.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M04",
+    "span_id": "S014",
+    "text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M04",
+    "span_id": "S015",
+    "text": "We will clearly label the two dates as statements in the relevant copies.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M04",
+    "span_id": "S016",
+    "text": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M05",
+    "span_id": "S017",
+    "text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M05",
+    "span_id": "S018",
+    "text": "by 10 April 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M05",
+    "span_id": "S019",
+    "text": "If I cannot locate a payment reference, I will report that gap.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M05",
+    "span_id": "S020",
+    "text": "I will not replace a missing bank record with the date stated in a reply.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M06",
+    "span_id": "S021",
+    "text": "The petition also mentions a no-dues certificate.",
+    "actual_role": "FACT",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M06",
+    "span_id": "S022",
+    "text": "For this meeting, that means a document saying no further amount is owed.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M06",
+    "span_id": "S023",
+    "text": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M06",
+    "span_id": "S024",
+    "text": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M07",
+    "span_id": "S025",
+    "text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M07",
+    "span_id": "S026",
+    "text": "Arjun, please prepare the short note",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M07",
+    "span_id": "S027",
+    "text": "by 11 April 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M07",
+    "span_id": "S028",
+    "text": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M08",
+    "span_id": "S029",
+    "text": "I accept that action.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M08",
+    "span_id": "S030",
+    "text": "I will keep the note short and include the source passages, not just case names.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M08",
+    "span_id": "S031",
+    "text": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M08",
+    "span_id": "S032",
+    "text": "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M09",
+    "span_id": "S033",
+    "text": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M09",
+    "span_id": "S034",
+    "text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M09",
+    "span_id": "S035",
+    "text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+    "actual_role": "OTHER",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M10",
+    "span_id": "S036",
+    "text": "Could we send a demand letter tomorrow?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M10",
+    "span_id": "S037",
+    "text": "That is a suggestion for discussion, not a commitment from me.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M10",
+    "span_id": "S038",
+    "text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M10",
+    "span_id": "S039",
+    "text": "I would prefer that the record shows this uncertainty clearly.",
+    "actual_role": "OTHER",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M11",
+    "span_id": "S040",
+    "text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M11",
+    "span_id": "S041",
+    "text": "Decision: keep any draft for review until the evidence gaps have been considered.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M11",
+    "span_id": "S042",
+    "text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+    "actual_role": "OTHER",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M12",
+    "span_id": "S043",
+    "text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M12",
+    "span_id": "S044",
+    "text": "We have not set a deadline for my table update.",
+    "actual_role": "OTHER",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "matter-a-meeting",
+    "source_file": "data/meetings/client_a_meeting.txt",
+    "turn_id": "M12",
+    "span_id": "S045",
+    "text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "We booked 3 p.m. tomorrow with the filing desk.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "Annexure C has seven pages; the index says nine.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M03",
+    "span_id": "S003",
+    "text": "Could we speak to the custodian of the signed original before that review?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M04",
+    "span_id": "S004",
+    "text": "The court hearing is listed for 18 August 2026 at 4:15 p.m.; that is separate from the filing desk slot",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M04",
+    "span_id": "S005",
+    "text": "I will review and share the agenda for the filing bundle discussion",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M04",
+    "span_id": "S006",
+    "text": "by 8 August 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M05",
+    "span_id": "S007",
+    "text": "The same listing communication directs us to upload the supporting bundle by 9 August 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M06",
+    "span_id": "S008",
+    "text": "I will check and upload the filing bundle bundle after confirming the required documents.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M07",
+    "span_id": "S009",
+    "text": "The file custodian confirmed an internal document inspection for filing bundle on 28 August 2026 at 10 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M08",
+    "span_id": "S010",
+    "text": "Is that an indexing error or are two sheets missing?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M09",
+    "span_id": "S011",
+    "text": "The client's scanned copy is seven pages too.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M10",
+    "span_id": "S012",
+    "text": "Maybe we can file it and supplement the pages later.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M11",
+    "span_id": "S013",
+    "text": "Cancel tomorrow's booking.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M11",
+    "span_id": "S014",
+    "text": "We cannot represent the bundle as complete.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M12",
+    "span_id": "S015",
+    "text": "I'll call the filing desk now to cancel the slot.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M13",
+    "span_id": "S016",
+    "text": "There is also a signature problem on the authorization.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M14",
+    "span_id": "S017",
+    "text": "Which signatory?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M15",
+    "span_id": "S018",
+    "text": "The last sheet has initials but no printed name.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M16",
+    "span_id": "S019",
+    "text": "Rishi, check the signed original and annexure numbering",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M16",
+    "span_id": "S020",
+    "text": "by 10 November 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M17",
+    "span_id": "S021",
+    "text": "I'll compare the signed copy with our seven-page scan.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M18",
+    "span_id": "S022",
+    "text": "Before anyone acts on the annexure numbering, bear this in mind:",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M18",
+    "span_id": "S023",
+    "text": "A missing authorization page could require the bundle to be corrected again.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M19",
+    "span_id": "S024",
+    "text": "I will record that potential consequence in the internal filing bundle note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M20",
+    "span_id": "S025",
+    "text": "We have not agreed a date for any external correspondence about filing bundle.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M21",
+    "span_id": "S026",
+    "text": "For filing bundle, I would distinguish the procedural order applicable to this file from the contents of a working chronology when assessing legal effect.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M22",
+    "span_id": "S027",
+    "text": "If the signed original cannot be produced, we might have to proceed without a reliable basis for the annexure numbering.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M23",
+    "span_id": "S028",
+    "text": "Could we include the source of each entry in the annexure numbering?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M24",
+    "span_id": "S029",
+    "text": "Yes, we will use that approach for filing bundle.",
+    "actual_role": "DECISION",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M25",
+    "span_id": "S030",
+    "text": "I will handle the source list for filing bundle.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M26",
+    "span_id": "S031",
+    "text": "I should reserve another slot immediately, then?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M27",
+    "span_id": "S032",
+    "text": "No replacement slot until Rishi reports.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M28",
+    "span_id": "S033",
+    "text": "The missing sheets may have been an unused cover; I am not sure.",
+    "actual_role": "FACT",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M29",
+    "span_id": "S034",
+    "text": "Without reaching a conclusion on liability, my reading is this: an unsigned or incomplete annexure may affect the reliability of a representation made in the filing.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M30",
+    "span_id": "S035",
+    "text": "The citation on my reading sheet for filing bundle is Order VII Rule 1 of the Code of Civil Procedure, 1908.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M31",
+    "span_id": "S036",
+    "text": "The Bharatiya Sakshya Adhiniyam, 2023 is another item on the reading list for filing bundle; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "meeting-filing-checklist",
+    "source_file": "data/meetings/filing-checklist.txt",
+    "turn_id": "M32",
+    "span_id": "S037",
+    "text": "We don't need to speculate in the status note.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "The commissioning email says all fourteen sensors are operational.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "I was on the floor.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M02",
+    "span_id": "S003",
+    "text": "The last two racks had blank panels.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M03",
+    "span_id": "S004",
+    "text": "The citation on my reading sheet for conveyor installation is Kailash Nath Associates v. Delhi Development Authority, (2015) 4 SCC 136.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M03",
+    "span_id": "S005",
+    "text": "Is the record sufficient to reach a view?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M04",
+    "span_id": "S006",
+    "text": "An acceptance certificate with a reservation may leave the commissioning obligation open.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M05",
+    "span_id": "S007",
+    "text": "The Sale of Goods Act, 1930 is another item on the reading list for conveyor installation; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M06",
+    "span_id": "S008",
+    "text": "For conveyor installation, I would distinguish the wording of the obligation and any agreed variation from the conduct recorded in the correspondence when assessing legal effect.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M07",
+    "span_id": "S009",
+    "text": "If the signed acceptance sheet cannot be produced, we might have to proceed without a reliable basis for the installation milestones.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M08",
+    "span_id": "S010",
+    "text": "Is the Indian Contract Act, 1872 actually applicable to the conveyor installation issue?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M09",
+    "span_id": "S011",
+    "text": "Did the installer say they would come back?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M10",
+    "span_id": "S012",
+    "text": "He said he was waiting for connectors.",
+    "actual_role": "FACT",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M10",
+    "span_id": "S013",
+    "text": "It was not in writing.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M11",
+    "span_id": "S014",
+    "text": "Can we sign the acceptance certificate with a handwritten reservation?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M12",
+    "span_id": "S015",
+    "text": "The certificate uses a checkbox for complete installation; a reservation may be overlooked.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M13",
+    "span_id": "S016",
+    "text": "The contract annexure has a separate site acceptance sheet.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M14",
+    "span_id": "S017",
+    "text": "Use the acceptance sheet to establish the exceptions, not the completion checkbox.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M15",
+    "span_id": "S018",
+    "text": "I'll arrange an inspection with the site engineer on 10 February 2026.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M16",
+    "span_id": "S019",
+    "text": "Morning or afternoon?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M17",
+    "span_id": "S020",
+    "text": "We haven't set a time.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M18",
+    "span_id": "S021",
+    "text": "I'll draft a reserved acceptance note after the inspection report is available.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M19",
+    "span_id": "S022",
+    "text": "Before anyone acts on the installation milestones, bear this in mind:",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M19",
+    "span_id": "S023",
+    "text": "Signing a complete-installation form could obscure the uninstalled sensors.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M20",
+    "span_id": "S024",
+    "text": "I will record that potential consequence in the internal conveyor installation note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M21",
+    "span_id": "S025",
+    "text": "We have not agreed a date for any external correspondence about conveyor installation.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M22",
+    "span_id": "S026",
+    "text": "Could we include the source of each entry in the installation milestones?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M23",
+    "span_id": "S027",
+    "text": "Yes, make that change to the installation milestones.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M24",
+    "span_id": "S028",
+    "text": "I will put that source information into the conveyor installation note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M25",
+    "span_id": "S029",
+    "text": "Would it be easier to release the retainer before the engineer arrives?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M26",
+    "span_id": "S030",
+    "text": "No decision to release payment.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M26",
+    "span_id": "S031",
+    "text": "The invoice status stays disputed.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M27",
+    "span_id": "S032",
+    "text": "I can give you serial numbers from the rack labels, if the engineer can photograph them.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M28",
+    "span_id": "S033",
+    "text": "Don't describe the missing sensors as defective; they're not installed.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M29",
+    "span_id": "S034",
+    "text": "The client confirmed the consultation on conveyor installation for 9 February 2026 at 2 p.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M30",
+    "span_id": "S035",
+    "text": "The cutoff for the internal issue note is 4 February 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M31",
+    "span_id": "S036",
+    "text": "The file custodian confirmed an internal document inspection for conveyor installation on 26 February 2026 at 10 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M32",
+    "span_id": "S037",
+    "text": "Could we request a further document inspection on 2 March 2026?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M33",
+    "span_id": "S038",
+    "text": "The external appointment for conveyor installation is provisional; do not book it.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-011",
+    "source_file": "data/meetings/legal-011.txt",
+    "turn_id": "M34",
+    "span_id": "S039",
+    "text": "That's an important distinction.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "One statement places the discussion in the conference room.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M01",
+    "span_id": "S002",
+    "text": "The other says it happened near the lift.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M02",
+    "span_id": "S003",
+    "text": "The typed statement begins with a location the witness didn't mention in her handwritten note.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M03",
+    "span_id": "S004",
+    "text": "The citation on my reading sheet for witness preparation is Section 63 of the Bharatiya Sakshya Adhiniyam, 2023.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M03",
+    "span_id": "S005",
+    "text": "Is the record sufficient to reach a view?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M04",
+    "span_id": "S006",
+    "text": "The evidentiary significance of each statement may depend on how it was taken.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M05",
+    "span_id": "S007",
+    "text": "Is the Code of Civil Procedure, 1908 actually applicable to the witness preparation issue?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M06",
+    "span_id": "S008",
+    "text": "Who typed it?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M07",
+    "span_id": "S009",
+    "text": "The case assistant prepared both drafts from separate phone calls.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M08",
+    "span_id": "S010",
+    "text": "Should we give both witnesses the same draft chronology so they can correct it?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M09",
+    "span_id": "S011",
+    "text": "No, we need independent accounts.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M09",
+    "span_id": "S012",
+    "text": "Do not show either witness the other's version.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M10",
+    "span_id": "S013",
+    "text": "The handwritten note has a coffee stain over part of the address.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M11",
+    "span_id": "S014",
+    "text": "I'll ask the case assistant for the original notes",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M11",
+    "span_id": "S015",
+    "text": "by 2 March 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M12",
+    "span_id": "S016",
+    "text": "And the contemporaneous call notes, if they exist.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M13",
+    "span_id": "S017",
+    "text": "I'll include those in the request.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M14",
+    "span_id": "S018",
+    "text": "Before anyone acts on the inconsistency chart, bear this in mind:",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M14",
+    "span_id": "S019",
+    "text": "Circulating a shared chronology could contaminate the independent recollections.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M15",
+    "span_id": "S020",
+    "text": "I will record that potential consequence in the internal witness preparation note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M16",
+    "span_id": "S021",
+    "text": "We have not agreed a date for any external correspondence about witness preparation.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M17",
+    "span_id": "S022",
+    "text": "Could we call the witness again to ask an open question about the location?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M18",
+    "span_id": "S023",
+    "text": "Yes, but do not suggest either room.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M19",
+    "span_id": "S024",
+    "text": "I'll arrange an independent follow-up with the witness once we receive her original note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M20",
+    "span_id": "S025",
+    "text": "I do not know what dates she is available.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M21",
+    "span_id": "S026",
+    "text": "Please don't assign a meeting date in the minutes.",
+    "actual_role": "OTHER",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M22",
+    "span_id": "S027",
+    "text": "The registry has confirmed a separate procedural listing in this matter for 27 February 2026 at 2 p.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M23",
+    "span_id": "S028",
+    "text": "The case diary records a deadline of 25 February 2026 for filing the supporting papers.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M24",
+    "span_id": "S029",
+    "text": "I will check and upload the witness preparation bundle after confirming the required documents.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M25",
+    "span_id": "S030",
+    "text": "I will send the preparation note for witness preparation",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M25",
+    "span_id": "S031",
+    "text": "by 24 February 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M26",
+    "span_id": "S032",
+    "text": "I have reserved 14 March 2026 at 11 a.m. with our records team to review the initial witness notes.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M27",
+    "span_id": "S033",
+    "text": "Understood.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-020",
+    "source_file": "data/meetings/legal-020.txt",
+    "turn_id": "M27",
+    "span_id": "S034",
+    "text": "Her availability is unknown.",
+    "actual_role": "OTHER",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "HR's sheet shows eleven leave days at exit.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "The employee says fourteen; he sent a screenshot from the portal.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M03",
+    "span_id": "S003",
+    "text": "Could we meet to review the leave reconciliation before we speak to the client?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M04",
+    "span_id": "S004",
+    "text": "Yes, I have booked our internal follow-up for 19 March 2026, 2 p.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M05",
+    "span_id": "S005",
+    "text": "I will prepare the internal brief on the exit settlement issues alone",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M05",
+    "span_id": "S006",
+    "text": "by 14 March 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M06",
+    "span_id": "S007",
+    "text": "I have reserved 30 March 2026 at 11 a.m. with our records team to review the leave register export.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M07",
+    "span_id": "S008",
+    "text": "Could we request a further document inspection on 7 April 2026?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M08",
+    "span_id": "S009",
+    "text": "The proposed client appointment for exit settlement has not been approved.",
+    "actual_role": "DECISION",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M09",
+    "span_id": "S010",
+    "text": "What date was that screenshot captured?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M10",
+    "span_id": "S011",
+    "text": "It is dated before the final working day.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M10",
+    "span_id": "S012",
+    "text": "I don't see an adjustment for the last week.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M11",
+    "span_id": "S013",
+    "text": "A provisional settlement could omit the adjustment for the final working week.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M12",
+    "span_id": "S014",
+    "text": "Can we keep that uncertainty visible while we check the leave register export?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M13",
+    "span_id": "S015",
+    "text": "Maybe we can settle on twelve days and finish the paperwork.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M14",
+    "span_id": "S016",
+    "text": "We have not agreed a compromise.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M15",
+    "span_id": "S017",
+    "text": "Withdraw that figure from the proposal; we should do a fresh reconciliation.",
+    "actual_role": "DECISION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M16",
+    "span_id": "S018",
+    "text": "I'll request the detailed leave register and final payroll entry",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M16",
+    "span_id": "S019",
+    "text": "by 25 March 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M17",
+    "span_id": "S020",
+    "text": "Please distinguish accrued leave from leave eligible for encashment.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M18",
+    "span_id": "S021",
+    "text": "The HR policy is in the file, but I haven't read the relevant version.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M19",
+    "span_id": "S022",
+    "text": "I will compare the calculation with the applicable policy after the records arrive.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M20",
+    "span_id": "S023",
+    "text": "We need to know which policy version was effective then.",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M21",
+    "span_id": "S024",
+    "text": "I'll include the effective dates in my comparison.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M22",
+    "span_id": "S025",
+    "text": "Without reaching a conclusion on liability, my reading is this: the leave policy may distinguish accrued days from days eligible for encashment.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M23",
+    "span_id": "S026",
+    "text": "Our brief has a reference to Kailash Nath Associates v. Delhi Development Authority, (2015) 4 SCC 136; its applicability still needs checking.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M24",
+    "span_id": "S027",
+    "text": "The Industrial Disputes Act, 1947 is another item on the reading list for exit settlement; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M25",
+    "span_id": "S028",
+    "text": "For exit settlement, I would distinguish the operative employment terms and any applicable policy from an entry in an internal register when assessing legal effect.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M26",
+    "span_id": "S029",
+    "text": "If the leave register export cannot be produced, we might have to proceed without a reliable basis for the leave reconciliation.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M27",
+    "span_id": "S030",
+    "text": "Should we send a provisional settlement sheet for signature?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M28",
+    "span_id": "S031",
+    "text": "I would avoid that until the numbers are checked.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-029",
+    "source_file": "data/meetings/legal-029.txt",
+    "turn_id": "M29",
+    "span_id": "S032",
+    "text": "No signature request yet.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "The map in the buyer's folder places the marker on the road.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "The older hand sketch places it inside the compound.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M03",
+    "span_id": "S003",
+    "text": "Neither drawing shows a scale I can read.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M04",
+    "span_id": "S004",
+    "text": "The client asked whether the fence can be moved this weekend.",
+    "actual_role": "FACT",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M05",
+    "span_id": "S005",
+    "text": "Without reaching a conclusion on liability, my reading is this: a sketch may describe an asserted boundary without establishing its surveyed position.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M06",
+    "span_id": "S006",
+    "text": "Our brief has a reference to Dahiben v. Arvindbhai Kalyanji Bhanusali, (2020) 7 SCC 366; its applicability still needs checking.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M07",
+    "span_id": "S007",
+    "text": "The Registration Act, 1908 is another item on the reading list for boundary review; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M08",
+    "span_id": "S008",
+    "text": "Which provision, if any, would make the Transfer of Property Act, 1882 material to boundary review?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M09",
+    "span_id": "S009",
+    "text": "We could instruct the contractor to follow the newer sketch.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M10",
+    "span_id": "S010",
+    "text": "Do not authorize fencing based on either sketch.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M11",
+    "span_id": "S011",
+    "text": "The surveyor may have original field measurements.",
+    "actual_role": "FACT",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M12",
+    "span_id": "S012",
+    "text": "Moving the fence now could trigger a dispute over encroachment.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M13",
+    "span_id": "S013",
+    "text": "Can we keep that uncertainty visible while we check the dated survey sheets?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M14",
+    "span_id": "S014",
+    "text": "We have not agreed a date for any external correspondence about boundary review.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M15",
+    "span_id": "S015",
+    "text": "For boundary review, I would distinguish the terms of the operative written instrument from the description used for internal comparison when assessing legal effect.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M16",
+    "span_id": "S016",
+    "text": "If the dated survey sheets cannot be produced, we might have to proceed without a reliable basis for the boundary reference comparison.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M17",
+    "span_id": "S017",
+    "text": "I'll contact the surveyor and ask for the field notes",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M17",
+    "span_id": "S018",
+    "text": "by 12 April 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M18",
+    "span_id": "S019",
+    "text": "Ask about the reference markers as well.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M19",
+    "span_id": "S020",
+    "text": "Yes, I'll include those in the request.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M20",
+    "span_id": "S021",
+    "text": "When those arrive, I'll compare the sketches against the recorded measurements.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M21",
+    "span_id": "S022",
+    "text": "No calendar deadline for that comparison.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M22",
+    "span_id": "S023",
+    "text": "We should state that the client's account of the boundary is not a verified finding.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M23",
+    "span_id": "S024",
+    "text": "Yes.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M23",
+    "span_id": "S025",
+    "text": "The boundary location remains unresolved.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M24",
+    "span_id": "S026",
+    "text": "Our internal team diary shows a review of boundary review on 10 April 2026 at 10 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M25",
+    "span_id": "S027",
+    "text": "I will send the preparation note for boundary review",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M25",
+    "span_id": "S028",
+    "text": "by 1 April 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M26",
+    "span_id": "S029",
+    "text": "The file custodian confirmed an internal document inspection for boundary review on 20 April 2026 at 10 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-039",
+    "source_file": "data/meetings/legal-039.txt",
+    "turn_id": "M27",
+    "span_id": "S030",
+    "text": "The photographs will be useful, but they cannot establish the surveyed line.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "The declaration says the adviser knows a director of a supplier, but doesn't say which.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "The adviser worked on two unrelated transactions last month.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M03",
+    "span_id": "S003",
+    "text": "We need to avoid assuming the relationship affects both.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M04",
+    "span_id": "S004",
+    "text": "Without reaching a conclusion on liability, my reading is this: a relationship disclosure alone may not determine whether a particular transaction is affected.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M05",
+    "span_id": "S005",
+    "text": "Our brief has a reference to Section 188 of the Companies Act, 2013; its applicability still needs checking.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M06",
+    "span_id": "S006",
+    "text": "The Information Technology Act, 2000 is another item on the reading list for conflict disclosure; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M07",
+    "span_id": "S007",
+    "text": "Is the Companies Act, 2013 actually applicable to the conflict disclosure issue?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M08",
+    "span_id": "S008",
+    "text": "Could we clear the adviser for the current transaction based on the declaration alone?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M09",
+    "span_id": "S009",
+    "text": "Not yet; keep the adviser out of the transaction review until details are provided.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M10",
+    "span_id": "S010",
+    "text": "Does that mean the adviser has been found to have a conflict?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M11",
+    "span_id": "S011",
+    "text": "No.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M11",
+    "span_id": "S012",
+    "text": "We have not established that.",
+    "actual_role": "FACT",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M12",
+    "span_id": "S013",
+    "text": "I will send a request for the supplier name and transaction details",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M12",
+    "span_id": "S014",
+    "text": "by 4 May 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M13",
+    "span_id": "S015",
+    "text": "The adviser may have access to the diligence folder already.",
+    "actual_role": "FACT",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M14",
+    "span_id": "S016",
+    "text": "Yusuf, check whether access is active and report back",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M14",
+    "span_id": "S017",
+    "text": "on 5 May 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M15",
+    "span_id": "S018",
+    "text": "I'll verify the actual permissions, not the invitation email.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M16",
+    "span_id": "S019",
+    "text": "The concern on conflict disclosure is practical: the adviser could gain access to restricted diligence information before the relationship is clarified.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M17",
+    "span_id": "S020",
+    "text": "Who can confirm the underlying signed disclosure?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M18",
+    "span_id": "S021",
+    "text": "We have not agreed a date for any external correspondence about conflict disclosure.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M19",
+    "span_id": "S022",
+    "text": "Could we include the source of each entry in the affected matter list?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M20",
+    "span_id": "S023",
+    "text": "Yes, we will use that approach for conflict disclosure.",
+    "actual_role": "DECISION",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M21",
+    "span_id": "S024",
+    "text": "I will revise the affected matter list accordingly.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M22",
+    "span_id": "S025",
+    "text": "Should we announce the conflict to the whole project team?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M23",
+    "span_id": "S026",
+    "text": "No announcement.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M23",
+    "span_id": "S027",
+    "text": "Restrict the working note to the review group.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M24",
+    "span_id": "S028",
+    "text": "The declaration needs to be retained in the record with its current wording.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M25",
+    "span_id": "S029",
+    "text": "Can I have a meeting date for reviewing affected matter list?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M26",
+    "span_id": "S030",
+    "text": "The records team confirmed the internal review for 1 May 2026 at 2 p.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M27",
+    "span_id": "S031",
+    "text": "Please finish the conflict disclosure issue list",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M27",
+    "span_id": "S032",
+    "text": "by 21 April 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M28",
+    "span_id": "S033",
+    "text": "I have reserved 8 May 2026 at 11 a.m. with our records team to review the signed disclosure.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-049",
+    "source_file": "data/meetings/legal-049.txt",
+    "turn_id": "M29",
+    "span_id": "S034",
+    "text": "Yes, without adding a conclusion about the relationship.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "The text of clause four in the board pack changed after Friday's agenda was sent.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "The new version says authorization includes borrowing.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M02",
+    "span_id": "S003",
+    "text": "The agenda version doesn't.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M03",
+    "span_id": "S004",
+    "text": "Our next internal board pack call is in the calendar for 29 June 2026 at 10 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M04",
+    "span_id": "S005",
+    "text": "The cutoff for the internal issue note is 22 June 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M05",
+    "span_id": "S006",
+    "text": "What if we meet with the client on 13 July 2026 at 11 a.m.?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M06",
+    "span_id": "S007",
+    "text": "The proposed client appointment for board pack has not been approved.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M07",
+    "span_id": "S008",
+    "text": "Was that wording adopted, or just proposed?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M08",
+    "span_id": "S009",
+    "text": "I have a redline from the secretary but no signed record.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M09",
+    "span_id": "S010",
+    "text": "Can we substitute the latest draft in the board pack?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M10",
+    "span_id": "S011",
+    "text": "Not without confirming approval.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M10",
+    "span_id": "S012",
+    "text": "Preserve the circulated version.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M11",
+    "span_id": "S013",
+    "text": "I'll ask the secretary for the approved resolution and meeting record",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M11",
+    "span_id": "S014",
+    "text": "by 5 July 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M12",
+    "span_id": "S015",
+    "text": "The agenda file is marked final, but so is the redline.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M13",
+    "span_id": "S016",
+    "text": "Ranjit, compare clause four across those versions",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M13",
+    "span_id": "S017",
+    "text": "by 6 July 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M14",
+    "span_id": "S018",
+    "text": "That can be done without the signed copy, provided the conclusion is provisional.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M15",
+    "span_id": "S019",
+    "text": "The concern on board pack is practical: a borrowing instruction could be based on an unapproved draft.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M16",
+    "span_id": "S020",
+    "text": "Who can confirm the underlying agenda and resolution drafts?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M17",
+    "span_id": "S021",
+    "text": "We have not agreed a date for any external correspondence about board pack.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M18",
+    "span_id": "S022",
+    "text": "Could I send the revised pack to the directors now?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M19",
+    "span_id": "S023",
+    "text": "No; the draft remains internal.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M20",
+    "span_id": "S024",
+    "text": "We should also note which version was actually circulated.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M21",
+    "span_id": "S025",
+    "text": "The citation on my reading sheet for board pack is Section 188 of the Companies Act, 2013.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M21",
+    "span_id": "S026",
+    "text": "Is the record sufficient to reach a view?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M22",
+    "span_id": "S027",
+    "text": "A resolution proposed in a board pack may not establish the authority actually adopted.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M23",
+    "span_id": "S028",
+    "text": "The Indian Contract Act, 1872 is another item on the reading list for board pack; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-078",
+    "source_file": "data/meetings/legal-078.txt",
+    "turn_id": "M24",
+    "span_id": "S029",
+    "text": "Yes, distinguish circulation from formal adoption.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "This worksheet records a reading at 10:20, but the sampling point column is blank.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M02",
+    "span_id": "S002",
+    "text": "The email calls it the north outlet.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M03",
+    "span_id": "S003",
+    "text": "That may be the planned location, not where it was measured.",
+    "actual_role": "FACT",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M04",
+    "span_id": "S004",
+    "text": "The equipment log might have coordinates.",
+    "actual_role": "FACT",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M05",
+    "span_id": "S005",
+    "text": "Could we meet to review the monitoring evidence mapping before we speak to the client?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M06",
+    "span_id": "S006",
+    "text": "The records team has confirmed the inspection appointment for environmental records on 29 July 2026 at 11:30 a.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M07",
+    "span_id": "S007",
+    "text": "I will prepare the internal brief on the environmental records issues alone",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M07",
+    "span_id": "S008",
+    "text": "by 19 July 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M08",
+    "span_id": "S009",
+    "text": "Could we enter north outlet and flag it as assumed?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M09",
+    "span_id": "S010",
+    "text": "Leave the location field blank; the email can be listed as a separate assertion.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M10",
+    "span_id": "S011",
+    "text": "I will obtain the signed field log and equipment record",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M10",
+    "span_id": "S012",
+    "text": "by 7 August 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M11",
+    "span_id": "S013",
+    "text": "Before anyone acts on the monitoring evidence mapping, bear this in mind:",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M11",
+    "span_id": "S014",
+    "text": "The report could attach a result to the wrong outlet.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M12",
+    "span_id": "S015",
+    "text": "I will record that potential consequence in the internal environmental records note.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M13",
+    "span_id": "S016",
+    "text": "Could we include the source of each entry in the monitoring evidence mapping?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M14",
+    "span_id": "S017",
+    "text": "Include the sources in the monitoring evidence mapping, please.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M15",
+    "span_id": "S018",
+    "text": "I will revise the monitoring evidence mapping accordingly.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M16",
+    "span_id": "S019",
+    "text": "Can the field log show which sample bottle matches the reading?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M17",
+    "span_id": "S020",
+    "text": "I'll look for that identifier too.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M18",
+    "span_id": "S021",
+    "text": "Zubin, compare the reading time and sample ID once Rohit has the records.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M19",
+    "span_id": "S022",
+    "text": "There is no agreed date for completing that comparison.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M20",
+    "span_id": "S023",
+    "text": "Our brief has a reference to Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal, (2020) 7 SCC 1; its applicability still needs checking.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M20",
+    "span_id": "S024",
+    "text": "Is the record sufficient to reach a view?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M21",
+    "span_id": "S025",
+    "text": "A reading may not establish the sampling location without a matching field record.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M22",
+    "span_id": "S026",
+    "text": "Is the Environment (Protection) Act, 1986 actually applicable to the environmental records issue?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M23",
+    "span_id": "S027",
+    "text": "Should the status report say compliant on the assumption it was the north outlet?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M24",
+    "span_id": "S028",
+    "text": "No compliance statement until the location and relevant records are verified.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-093",
+    "source_file": "data/meetings/legal-093.txt",
+    "turn_id": "M25",
+    "span_id": "S029",
+    "text": "The existing report should state the missing field.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M01",
+    "span_id": "S001",
+    "text": "The permit copy says ending 7194.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M01",
+    "span_id": "S002",
+    "text": "The application says 7914.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M02",
+    "span_id": "S003",
+    "text": "The chassis number line is cropped on the scan.",
+    "actual_role": "DOCUMENT_STATUS",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M03",
+    "span_id": "S004",
+    "text": "The records team has confirmed the inspection appointment for transport permit on 14 August 2026 at 4:15 p.m.",
+    "actual_role": "SCHEDULED_EVENT",
+    "predicted_role": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M04",
+    "span_id": "S005",
+    "text": "The cutoff for the internal issue note is 2 August 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M05",
+    "span_id": "S006",
+    "text": "Could this be a replacement vehicle?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M06",
+    "span_id": "S007",
+    "text": "The dispatch team mentioned a substitution but sent no revised application.",
+    "actual_role": "FACT",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M07",
+    "span_id": "S008",
+    "text": "Dispatch could use a permit for the wrong vehicle.",
+    "actual_role": "RISK",
+    "predicted_role": "RISK"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M08",
+    "span_id": "S009",
+    "text": "Can we keep that uncertainty visible while we check the vehicle registration record?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M09",
+    "span_id": "S010",
+    "text": "Could we include the source of each entry in the identifier comparison?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M10",
+    "span_id": "S011",
+    "text": "Include the sources in the identifier comparison, please.",
+    "actual_role": "DECISION",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M11",
+    "span_id": "S012",
+    "text": "I will handle the source list for transport permit.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M12",
+    "span_id": "S013",
+    "text": "Maybe we should correct the application number ourselves to match the permit.",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M13",
+    "span_id": "S014",
+    "text": "Do not alter either document; verify the registered vehicle first.",
+    "actual_role": "DECISION",
+    "predicted_role": "DECISION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M14",
+    "span_id": "S015",
+    "text": "I'll request a readable permit copy, application history and registration certificate",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M14",
+    "span_id": "S016",
+    "text": "by 24 August 2026.",
+    "actual_role": "DEADLINE",
+    "predicted_role": "DEADLINE"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M15",
+    "span_id": "S017",
+    "text": "We need the full identifier, not only the last four digits.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M16",
+    "span_id": "S018",
+    "text": "I'll ask for the complete registration and chassis details.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M17",
+    "span_id": "S019",
+    "text": "Rafik, prepare a comparison of the identifiers once that material arrives.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "ACTION_ITEM"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M18",
+    "span_id": "S020",
+    "text": "There is no specified date for the comparison.",
+    "actual_role": "OTHER",
+    "predicted_role": "OTHER"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M19",
+    "span_id": "S021",
+    "text": "The authority named in the brief is the Motor Vehicles Act, 1988.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M19",
+    "span_id": "S022",
+    "text": "Is the record sufficient to reach a view?",
+    "actual_role": "OPEN_QUESTION",
+    "predicted_role": "OPEN_QUESTION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M20",
+    "span_id": "S023",
+    "text": "A permit number matching one copy may not establish the registered vehicle's identity.",
+    "actual_role": "LEGAL_INTERPRETATION",
+    "predicted_role": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M21",
+    "span_id": "S024",
+    "text": "The Bharatiya Sakshya Adhiniyam, 2023 is another item on the reading list for transport permit; its relevance is not settled.",
+    "actual_role": "LEGAL_REFERENCE",
+    "predicted_role": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M22",
+    "span_id": "S025",
+    "text": "Should we tell dispatch that the replacement is approved?",
+    "actual_role": "RECOMMENDATION",
+    "predicted_role": "RECOMMENDATION"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M23",
+    "span_id": "S026",
+    "text": "No, the substitution is only a reported possibility.",
+    "actual_role": "DECISION",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M24",
+    "span_id": "S027",
+    "text": "The permit user has not confirmed that the vehicles are the same.",
+    "actual_role": "FACT",
+    "predicted_role": "FACT"
+  },
+  {
+    "meeting_id": "legal-meeting-100",
+    "source_file": "data/meetings/legal-100.txt",
+    "turn_id": "M25",
+    "span_id": "S028",
+    "text": "Leave the status unresolved.",
+    "actual_role": "ACTION_ITEM",
+    "predicted_role": "DECISION"
+  }
+]

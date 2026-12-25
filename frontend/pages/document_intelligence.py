@@ -52,17 +52,57 @@ def _show_outcome(outcome) -> None:
     if outcome.registration and outcome.registration.duplicate:
         duplicate = outcome.registration.duplicate
         label = "Exact file duplicate" if duplicate.kind == "exact_file" else "Same normalized content under another filename"
-        st.success(f"{label}: linked to {duplicate.document_id} · version {duplicate.version_id}. No second extraction was stored.")
+        st.success(f"{label}: linked to {duplicate.document_id} ? version {duplicate.version_id}. No second extraction was stored.")
         return
+
     if outcome.registration is None:
         st.error(result.error or f"Processing stopped: {result.status}.")
-        return
-    message = f"Stored as {outcome.registration.document_id} · version {outcome.registration.version_id}."
-    if result.status in {"failed", "partial"}:
-        st.warning(message + f" Extraction status: {result.status}; inspect each page status before relying on text.")
     else:
-        st.success(message)
-    st.caption(f"Document status: {result.status}. Stored {len(result.pages)} requested page result(s); found {outcome.entity_count} rule-tagged entities and created {outcome.passage_count} passages.")
+        message = f"Stored as {outcome.registration.document_id} ? version {outcome.registration.version_id}."
+        if result.status in {"failed", "partial"}:
+            st.warning(message + f" Extraction status: {result.status}; inspect each page status before relying on text.")
+        else:
+            st.success(message)
+
+    st.caption(
+        f"Document status: {result.status}. Stored {len(result.pages)} "
+        f"requested page result(s); found {outcome.entity_count} rule-tagged "
+        f"entities and created {outcome.passage_count} passages."
+    )
+
+    if result.status in {"failed", "partial", "unsupported", "too_large",
+                         "malformed", "encrypted", "empty",
+                         "invalid_page_selection"} or result.error:
+        with st.expander("Processing diagnostic and recovery", expanded=True):
+            st.write(f"**Status:** `{result.status}`")
+            st.write(f"**Scope:** `{result.scope}`")
+            st.write(f"**Document ID:** `{result.document_id}`")
+            st.write(f"**Version ID:** `{result.version_id}`")
+            if result.error:
+                st.error(result.error)
+
+            recovery = {
+                "unsupported": "Upload a supported PDF document.",
+                "too_large": "Choose a PDF within the configured upload size limit.",
+                "malformed": "Check that the PDF opens correctly, then export a fresh PDF copy.",
+                "encrypted": "Provide an unencrypted PDF that you are authorized to process.",
+                "empty": "Check that the PDF contains readable pages.",
+                "invalid_page_selection": "Select valid page numbers and retry.",
+                "failed": "Check the page-level errors, PDF readability, and OCR availability before retrying.",
+                "partial": "Review failed pages individually. Retry OCR only when the required language is installed.",
+            }
+            st.info("**Suggested recovery:** " + recovery.get(
+                result.status, "Review the error details and retry after correcting the source or runtime issue."
+            ))
+
+            for page in result.pages:
+                if page.error or page.status not in {"extracted", "ocr_extracted"}:
+                    st.write(
+                        f"Page {page.page_number}: status `{page.status}`, "
+                        f"method `{page.method}`"
+                    )
+                    if page.error:
+                        st.caption(page.error)
 
 
 def render(settings: Settings) -> None:
@@ -91,7 +131,7 @@ def render(settings: Settings) -> None:
         language_label = st.selectbox("Document language", tuple(languages), key="document_language")
         documents = store.list_documents(scope)
         choices = {"Create a new document": None}
-        choices.update({f"{row['display_name']} · {row['document_id']}": row for row in documents})
+        choices.update({f"{row['display_name']} Â· {row['document_id']}": row for row in documents})
         target_label = st.selectbox("Version relationship", tuple(choices), help="Choose an existing document only when this upload is a corrected/new version of that same document.")
         if st.button("Process uploaded PDF", type="primary", disabled=uploaded is None, key="process_upload"):
             payload = uploaded.getvalue()
@@ -108,10 +148,10 @@ def render(settings: Settings) -> None:
     samples = catalog.for_scope(scope)
     if samples:
         with st.expander("Process a local source sample"):
-            options = {f"{sample.name} · pages {sample.pages or 'all'}": sample for sample in samples}
+            options = {f"{sample.name} Â· pages {sample.pages or 'all'}": sample for sample in samples}
             selected = st.selectbox("Available PDF", tuple(options), key=f"sample_{scope}")
             sample = options[selected]
-            st.caption(f"Requested page(s): {sample.pages or 'all pages'} · scope: {scope_label}")
+            st.caption(f"Requested page(s): {sample.pages or 'all pages'} Â· scope: {scope_label}")
             if st.button("Process selected sample", key=f"process_sample_{scope}"):
                 try:
                     _show_outcome(_ingest_sample(sample, catalog, service, store))
@@ -126,7 +166,7 @@ def render(settings: Settings) -> None:
             st.write("Create a separate, source-linked passage file from the unchanged legal text. Statutory passage offsets retain their supplied physical page map; judgment passages link to document-global text offsets.")
             if st.button("Prepare passages for all supplied legal records", key="prepare_legal_passages"):
                 try:
-                    with st.spinner("Segmenting source text locally…"):
+                    with st.spinner("Segmenting source text locallyâ€¦"):
                         prepared = prepare_corpus_passages(corpus_path, settings.data_dir / "legal_passages.jsonl")
                     st.success(f"Prepared {prepared.passage_count:,} passages from {prepared.record_count:,} records and {prepared.source_words:,} source words.")
                     st.caption(f"Derived local output: {prepared.output_path.name}. Source records were read only.")
@@ -139,10 +179,10 @@ def render(settings: Settings) -> None:
     if not documents:
         st.info("No documents have been processed in this scope yet. Upload a PDF or select a local source sample.")
         return
-    labels = {f"{row['display_name']} · {row['document_id']}": row for row in documents}
+    labels = {f"{row['display_name']} Â· {row['document_id']}": row for row in documents}
     selected_doc = labels[st.selectbox("Document", tuple(labels), key=f"stored_doc_{scope}")]
     versions = store.list_versions(scope, selected_doc["document_id"])
-    version_labels = {f"{row['version_id']} · {row['file_name']}" + (" · current" if row["version_id"] == selected_doc["active_version_id"] else " · older") : row for row in versions}
+    version_labels = {f"{row['version_id']} Â· {row['file_name']}" + (" Â· current" if row["version_id"] == selected_doc["active_version_id"] else " Â· older") : row for row in versions}
     selected_version = version_labels[st.selectbox("Version", tuple(version_labels), key=f"stored_version_{scope}_{selected_doc['document_id']}")]
     if selected_version["version_id"] != selected_doc["active_version_id"]:
         st.info(f"This is an older source version. A newer version is available: {selected_doc['active_version_id']}. Existing page references still open this copy.")
@@ -156,17 +196,17 @@ def render(settings: Settings) -> None:
     status_counts: dict[str, int] = {}
     for page in pages:
         status_counts[page["status"]] = status_counts.get(page["status"], 0) + 1
-    st.caption("Page statuses: " + " · ".join(f"{name}: {count}" for name, count in status_counts.items()))
-    page_map = {f"Page {row['page_number']} · {row['status']} · {row['method']}": row for row in pages}
+    st.caption("Page statuses: " + " Â· ".join(f"{name}: {count}" for name, count in status_counts.items()))
+    page_map = {f"Page {row['page_number']} Â· {row['status']} Â· {row['method']}": row for row in pages}
     selected_page = page_map[st.selectbox("Source page", tuple(page_map), key=f"stored_page_{scope}_{selected_doc['document_id']}_{selected_version['version_id']}")]
     source_col, text_col = st.columns([1, 1])
     with source_col:
         try:
-            st.image(_page_image(store.get_pdf_bytes(scope, selected_doc["document_id"], selected_version["version_id"]), selected_page["page_number"]), caption=f"Original PDF · page {selected_page['page_number']}", use_container_width=True)
+            st.image(_page_image(store.get_pdf_bytes(scope, selected_doc["document_id"], selected_version["version_id"]), selected_page["page_number"]), caption=f"Original PDF Â· page {selected_page['page_number']}", use_container_width=True)
         except (pymupdf.FileDataError, IndexError, OSError):
             st.warning("Original page preview could not be rendered. The stored PDF remains unchanged.")
     with text_col:
-        st.markdown(f"**Extraction status:** `{selected_page['status']}` · method `{selected_page['method']}`")
+        st.markdown(f"**Extraction status:** `{selected_page['status']}` Â· method `{selected_page['method']}`")
         if selected_page["error"]:
             st.warning(selected_page["error"])
         st.text_area("Extracted page text", selected_page["text"], height=380, disabled=True, key=f"page_text_{scope}_{selected_doc['document_id']}_{selected_version['version_id']}_{selected_page['page_number']}")
@@ -187,12 +227,12 @@ def render(settings: Settings) -> None:
     if not page_entities:
         st.info("No rule-tagged entities were found on this page. This is not a statement that the page contains no names or legal details.")
     else:
-        entity_labels = [f"{item['entity_type']} · {item['text']} · chars {item['start_offset']}–{item['end_offset']}" for item in page_entities]
+        entity_labels = [f"{item['entity_type']} Â· {item['text']} Â· chars {item['start_offset']}â€“{item['end_offset']}" for item in page_entities]
         picked = page_entities[st.selectbox("Inspect entity source", range(len(page_entities)), format_func=lambda i: entity_labels[i], key=f"entity_{scope}_{selected_doc['document_id']}_{selected_page['page_number']}")]
         assert selected_page["text"][picked["start_offset"]:picked["end_offset"]] == picked["text"]
         st.success(f"Exact source text: {picked['text']}")
-        st.caption(f"Type: {picked['entity_type']} · page {picked['page_number']} · offset {picked['start_offset']}:{picked['end_offset']} · confidence: not provided by rules")
-        st.code(f"vaidh://{scope}/{picked['document_id']}/{picked['version_id']}/page/{picked['page_number']}#char={picked['start_offset']}:{picked['end_offset']}", language="text")
+        st.caption(f"Type: {picked['entity_type']} Â· page {picked['page_number']} Â· offset {picked['start_offset']}:{picked['end_offset']} Â· confidence: not provided by rules")
+        st.code(f"vaidh://{scope}/{selected_doc['document_id']}/{selected_version['version_id']}/page/{picked['page_number']}#char={picked['start_offset']}:{picked['end_offset']}", language="text")
 
     passages = store.get_passages(scope, selected_doc["document_id"], selected_version["version_id"])
     page_passages = [passage for passage in passages if passage["page_number"] == selected_page["page_number"]]
@@ -200,7 +240,7 @@ def render(settings: Settings) -> None:
     if not page_passages:
         st.info("No passage was created for this page because no text was extracted.")
     for passage in page_passages:
-        with st.expander(f"{passage['passage_id'][:24]}… · chars {passage['start_offset']}–{passage['end_offset']}"):
+        with st.expander(f"{passage['passage_id'][:24]}â€¦ Â· chars {passage['start_offset']}â€“{passage['end_offset']}"):
             st.write(passage["text"])
             st.code(f"vaidh://{scope}/{selected_doc['document_id']}/{selected_version['version_id']}/page/{selected_page['page_number']}#char={passage['start_offset']}:{passage['end_offset']}", language="text")
 
@@ -216,4 +256,3 @@ def _available_ocr_languages() -> tuple[str, ...]:
         return tuple(sorted(TesseractOcr().available_languages()))
     except Exception:
         return ()
-

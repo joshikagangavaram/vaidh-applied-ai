@@ -160,6 +160,20 @@ def render(settings: Settings | None = None) -> None:
         "and evaluate claims within matter boundaries.",
     )
 
+    matter_scope = st.selectbox(
+        "Matter workspace",
+        ["Client A", "Client B"],
+        key="evidence_matter_scope",
+    )
+
+    if matter_scope == "Client B":
+        st.info(
+            "Client B workspace: no Client B evidence-comparison dataset "
+            "or claim-check cases are configured. Client A evidence and "
+            "claim results are unavailable in this workspace."
+        )
+        return
+
     try:
         data = extract_client_a_payment_evidence()
     except (FileNotFoundError, ValueError, OSError) as exc:

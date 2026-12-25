@@ -66,6 +66,11 @@ def _show_result(item: dict) -> None:
 
 def render() -> None:
     page_header("Legal Research", "Task 2 · Public corpus search", "Sparse, dense-vector and hybrid search over the supplied legal library.")
+    matter_scope = st.selectbox(
+        "Matter workspace",
+        ["Client A", "Client B"],
+        key="legal_research_matter_scope",
+    )
     if not st.session_state.get("task2_load_index", False):
         st.info("The public corpus index is prepared locally when requested. This loads all 244 records and their source-linked passages.")
         if st.button("Load legal search indexes", type="primary"):
@@ -80,14 +85,18 @@ def render() -> None:
         return
     coverage = search.coverage()
     st.info(f"Sparse and dense indexes cover **{coverage['records']} records / {coverage['words']:,} source words** across {coverage['passages']:,} source-linked passages. Dense retrieval uses local hashed token and character n-gram vectors, not a pretrained semantic model.")
-    petition_q, petition_found = petition_question(PACK / "data/matters/matter-a/petition.pdf")
-    st.markdown("**Question generated from Client A petition**")
-    st.code(petition_q)
-    if not petition_found:
-        st.caption("Petition text could not be confirmed; this fixed public evaluation wording remains unchanged across methods.")
+    petition_q = ""
+    if matter_scope == "Client A":
+        petition_q, petition_found = petition_question(PACK / "data/matters/matter-a/petition.pdf")
+        st.markdown("**Question generated from Client A petition**")
+        st.code(petition_q)
+        if not petition_found:
+            st.caption("Petition text could not be confirmed; use a manually entered question.")
+    else:
+        st.info("Client B workspace: shared public legal search only. Client A petition content is unavailable.")
     question = st.text_area("Search question", value=st.session_state.get("task2_question", ""), height=85, placeholder="Ask about a rule or judgment")
     left, right = st.columns(2)
-    if left.button("Use petition-derived question"):
+    if matter_scope == "Client A" and left.button("Use petition-derived question"):
         st.session_state["task2_question"] = petition_q
         st.rerun()
     court = right.selectbox("Court filter", ["All courts", "Supreme Court of India"], index=0)
@@ -99,7 +108,10 @@ def render() -> None:
     if not submitted:
         _show_metrics()
         return
-    q = question.strip() or petition_q
+    q = question.strip() or (petition_q if matter_scope == "Client A" else "")
+    if not q:
+        st.error("Enter a search question for this workspace.")
+        return
     filters = {"court": None if court == "All courts" else court, "decision_date_to": date_to.strip() or None, "document_type": None if doc_type == "All types" else doc_type}
     if filters["decision_date_to"]:
         try:

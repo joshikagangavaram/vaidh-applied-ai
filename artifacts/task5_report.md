@@ -1,4 +1,4 @@
-﻿# VAIDH — Task 5: Reliability, Privacy and Performance
+# VAIDH — Task 5: Reliability, Privacy and Performance
 
 ## 1. Performance evaluation
 
@@ -71,3 +71,34 @@ The skipped test is retained as reported by pytest; it is not counted as a pass.
 ## Conclusion
 
 The evaluated optimization reduced full-corpus benchmark runtime while preserving measured retrieval quality. Document-store tests passed for retry recovery, immutable versioning, workspace isolation, duplicate handling and source integrity. The results and limitations are retained as reproducible project artifacts.
+
+## 8. Scalability and GPU readiness
+
+### Current deployment
+
+VAIDH is implemented as a local, single-user Streamlit application using CPU-based processing. This is appropriate for the supplied assignment corpus and avoids unnecessary infrastructure complexity.
+
+### Growth strategy
+
+If the workload grows beyond the current assignment scale:
+
+1. **Concurrent users:** Separate the user interface from backend services and introduce authenticated API access.
+2. **Database:** Move from the local document store to PostgreSQL with appropriate indexing and transaction management.
+3. **Document storage:** Use durable object storage for uploaded PDFs and immutable document versions.
+4. **Background processing:** Introduce a task queue for expensive PDF extraction, OCR and model inference.
+5. **Search:** Evaluate dedicated vector indexing and distributed retrieval only when corpus size and measured latency justify them.
+6. **Privacy:** Enforce workspace authorization at the service and database layers, with audit logging and encryption for stored data.
+
+### GPU acceleration strategy
+
+The current implementation does not require a GPU. If future workloads include larger transformer models, higher inference throughput or model fine-tuning:
+
+- Use a compatible GPU for transformer training and batch inference.
+- Keep CPU execution as a fallback for environments without GPU support.
+- Benchmark GPU memory, throughput, latency and accuracy against the CPU baseline.
+- Retain sparse BM25 retrieval on CPU unless measurements justify another approach.
+- Use batching and model quantization where appropriate to improve inference efficiency.
+
+### Scaling decision
+
+GPU infrastructure and distributed services are future deployment options, not implemented or benchmarked capabilities of this assignment. They should be introduced only when workload measurements demonstrate a need.

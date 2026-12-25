@@ -1,4 +1,4 @@
-﻿# Task 3 — Legal Search Reranking
+# Task 3 — Legal Search Reranking
 
 ## Overview
 
@@ -124,7 +124,7 @@ The full-feature configuration also outperforms the without-bigram configuration
 | Q07 | 0.5000 | 1.0000 | 1.0000 |
 | Q08 | 1.0000 | 1.0000 | 1.0000 |
 | Q09 | 1.0000 | 1.0000 | 1.0000 |
-| Q10 | 1.0000 | 1.0000 | 1.0000 |
+| Q10 | 1.0000 | 1.0000 | 0.5000 |
 
 Q02 and Q07 improve over the Hybrid baseline. Q05 is a regression for both rerankers and should be considered during future evaluation.
 
@@ -137,6 +137,8 @@ The reconstructed experiment is reproduced using:
 ```powershell
 python .\scripts\train_task3_reconstructed.py
 python .\scripts\evaluate_task3_reconstructed.py
+```
+
 ## Limitations
 
 - The reranker uses lexical features rather than a semantic language model.

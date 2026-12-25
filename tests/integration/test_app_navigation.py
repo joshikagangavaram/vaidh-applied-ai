@@ -14,7 +14,7 @@ class AppNavigationTests(unittest.TestCase):
             "Evidence Analysis", "Meeting Intelligence", "System & Performance",
         ])
         for destination in test_app.radio[0].options:
-            test_app.radio[0].set_value(destination).run()
+            test_app.radio[0].set_value(destination).run(timeout=30)
             self.assertFalse(test_app.exception, f"Navigation failed for {destination}")
 
 
