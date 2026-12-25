@@ -43,6 +43,7 @@ class LegalSearch:
         self.record_count = record_count
         self.source_words = source_words
         self.doc_tokens = [_tokens(p.text) for p in passages]
+        self.term_frequencies = [Counter(tokens) for tokens in self.doc_tokens]
         self.lengths = [len(t) for t in self.doc_tokens]
         self.avgdl = sum(self.lengths) / max(1, len(self.lengths))
         df = Counter()
@@ -87,7 +88,7 @@ class LegalSearch:
         q = _tokens(query)
         scores = {}
         for i in indices:
-            counts = Counter(self.doc_tokens[i]); dl = self.lengths[i]; score = 0.0
+            counts = self.term_frequencies[i]; dl = self.lengths[i]; score = 0.0
             for term in q:
                 tf = counts[term]
                 if tf:
