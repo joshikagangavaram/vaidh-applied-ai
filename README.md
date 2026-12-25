@@ -45,3 +45,13 @@ Settings use `VAIDH_*` environment variables; `.env.example` documents non-secre
 ## Dependency licensing
 
 PyMuPDF is distributed under AGPL or a commercial license. Review the license terms before distributing or deploying a proprietary version. The current local foundation uses the package for PDF parsing and page rendering.
+
+### Windows OCR setup
+
+Install Tesseract OCR with the eng and hin language data. For the standard installation path, run these commands in PowerShell before launching VAIDH:
+
+```powershell
+$env:VAIDH_TESSERACT_CMD = "C:\Program Files\Tesseract-OCR\tesseract.exe"
+$env:TESSDATA_PREFIX = "C:\Program Files\Tesseract-OCR\tessdata"
+& $env:VAIDH_TESSERACT_CMD --list-langs
+```
